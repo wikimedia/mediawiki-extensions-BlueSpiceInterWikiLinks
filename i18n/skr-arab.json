@@ -1,0 +1,31 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-interwikilinks-desc": "انٹروکی لنک رلاوݨ، سودھݨ تے مٹاوݨ کیتے انتظام انٹرفیس",
+	"bs-interwikilinks-invalid-pfx-spc": "اڳیتر غلط ہے۔ مہربانی کر تے خالی جاہیں کائنی ورتو۔",
+	"bs-interwikilinks-invalid-url-spc": "URL غلط ہے۔ مہربانی کر تے خالی جاہیں کائنی ورتو۔",
+	"bs-interwikilinks-label": "انٹروکی لنک",
+	"bs-interwikilinks-link-created": "انٹروکی لنک بݨایا ڳئے۔",
+	"bs-interwikilinks-link-added": "انٹروکی لنک رلایا ڳئے۔",
+	"bs-interwikilinks-link-deleted": "انٹروکی لنک مٹایا ڳئے۔",
+	"bs-interwikilinks-nooldpfx": "پچھلا اڳیتر کائنی ملیا۔",
+	"bs-interwikilinks-nopfx": "مہربانی کر تے اڳیتر ݙیو۔",
+	"bs-interwikilinks-nourl": "مہربانی کر تے URL ݙیو۔",
+	"bs-interwikilinks-pfxtoolong": "اڳیتر ٻہوں لمبا ہے۔ مہربانی کر تے ودھ توں ودھ 32 اکھر ورتو۔",
+	"bs-interwikilinks-pfxexists": "ایہ اڳیتر پہلے توں موجود ہے۔",
+	"bs-interwikilinks-headerprefix": "اڳیتر",
+	"bs-interwikilinks-titleaddinterwikilink": "انٹروکی لنک رلاؤ",
+	"bs-interwikilinks-titleeditinterwikilink": "انٹروکی لنک سودھو",
+	"bs-interwikilinks-labelprefix": "اڳیتر",
+	"bs-interwikilinks-titledeleteinterwikilink": "انٹروکی لنک مٹاؤ",
+	"bs-interwikilinks-confirmdeleteinterwikilink": "کیا تساں یقینی وے جو ایہ انٹروکی لنک مٹاوݨا چاہندے وے؟",
+	"bs-interwikilinks-link-edited": "انٹروکی لنک سودھیا ڳئے",
+	"apihelp-bs-interwikilinks-tasks-summary": "ایکسٹینشن InterWikiLinks کیتے کم ݙیندی ہے۔",
+	"action-interwikilinks-viewspecialpage": "خاص صفحہ \"{{int:bs-interwikilinks-label}}\" ݙیکھو",
+	"interwikilinks": "انٹروکی لنکس",
+	"right-interwikilinks-viewspecialpage": "خاص صفحے [[Special:InterWikiLinks]] تئیں رسائی",
+	"bs-interwikilinks-url-validate-fail": "URL دی تصدیق کائنی تھی سڳی۔"
+}
